@@ -1,0 +1,3 @@
+# ROM files are too large for git, hosted as GitHub Release assets
+rom/
+boot_backup.img
